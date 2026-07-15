@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+*.log
+.env*
+!.env.example
+.vercel/
+*.tsbuildinfo
+client_secret*.json
+showcase-video/
+scripts/create-showcase*
+scripts/create-neural-voiceover.py
